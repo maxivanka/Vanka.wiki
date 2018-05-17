@@ -3,7 +3,7 @@ Nokia 8600 luna được ra mắt vào Tháng 05 năm 2007, tính đến nay đ�
 
 ![Điện thoại nokia 8600 luna cũ chính hãng toàn quốc](https://trumnokiaco.com/wp-content/uploads/2017/08/dien-thoai-nokia-8600-chinh-hang-gia-re-.jpg)
 
-** **ĐIỆN THOẠI NOKIA 8600 LUNA CŨ VÀ NHỮNG LÝ DO NÓ CÒN TỒN TẠI TỚI BÂY GIỜ**
+# ** **ĐIỆN THOẠI NOKIA 8600 LUNA CŨ VÀ NHỮNG LÝ DO NÓ CÒN TỒN TẠI TỚI BÂY GIỜ**
 
 Như các bạn biết đấy, nokia 8600 đã được sản xuất cách đây hơn 10 năm nhưng hiện nay trên thị trường đều cùng nhau rao bán rất nhiều. Vậy câu hỏi đặt ra là những chiếc điện thoại 8600 được gọi là chính hãng kia từ đây ra? Để trả lời câu hỏi này, tôi có đến một đơn vị chuyên bán đồ cổ đặc biệt là chuyên về điện thoại nokia cổ và cũ. tại đây phần lớn khúc mắc chúng tôi đều có câu trả lời
 
@@ -17,7 +17,7 @@ Các bạn nhìn dưới 2 hình này xem. ( tôi có chụp lại tại cửa h
 
 Đấy các bạn thấy chưa có nhiều lắm, nhiều sự khác biệt lắm mà nhìn sơ qua là biết, nhưng có mấy ai lại nhìn được
 
-** **MỘT SỐ CÁCH MUA ĐIỆN THOẠI NOKIA 8600 LUNA CŨ TẠI TPHCM - HÀ NỘI - ĐÀ NẴNG - HẢI PHÒNG**
+# ** **MỘT SỐ CÁCH MUA ĐIỆN THOẠI NOKIA 8600 LUNA CŨ TẠI TPHCM - HÀ NỘI - ĐÀ NẴNG - HẢI PHÒNG**
 
 
 
