@@ -34,5 +34,5 @@ Nhưng còn những anh chị ở xa ở tỉnh thì sao? Vấn đề này thì 
 ![Tất cả điện thoại nokia cổ tại đây](https://trumnokiaco.com/wp-content/uploads/2017/09/21731262_2060545787502361_8668658756950731108_n.jpg)
 
 Sau khi nghe xong câu trả lời, chúng tôi đã thực hành và quả đúng như vậy nhiều cửa hàng họ không dám cho khách xem hàng trước bởi bên trong là sản phẩm đã thay vỏ hoặc sản phẩm kém chất lượng. Và có thể tin rằng những lời khuyên trên thật sự hữu ích cho những ai đang cần nhiều hơn thông tin về điện thoại cổ. Và tất nhiên hành trình của chúng tôi không dừng lại ở Trùm Nokia Cổ Việt Nam sắp tới chúng tôi đến một cửa hàng điện thoại cổ khác với tên rất Men 
-À quên mất, Mọi người like và share trang fanpage điện thoại nokia cổ 8600 để cập nhật nhiều hơn thông tin đặc biệt về chiếc điện thoại này tại đây nhé: **[https://vi-vn.facebook.com/nokia8600luna.vn/](https://vi-vn.facebook.com/nokia8600luna.vn/)**
+À quên mất, Mọi người like và share trang fanpage điện thoại nokia cổ 8600 để cập nhật nhiều hơn thông tin đặc biệt về chiếc điện thoại này tại đây nhé: **[https://vi-vn.facebook.com/nokia8600luna.com.vn/](https://vi-vn.facebook.com/nokia8600luna.com.vn/)**
 
